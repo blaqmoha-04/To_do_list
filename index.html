@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BM.dev Studio — Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="logo.png" alt="BM.dev Studio" class="logo">
+      </div>
+      <p class="date-label" id="date-label"></p>
+      <h1>My tasks<span>.</span></h1>
+    </header>
+
+    <div class="input-row">
+      <input type="text" id="task-input" placeholder="Add a task…" maxlength="200">
+      <button id="add-btn">+</button>
+    </div>
+
+    <div class="filters">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="done">Done</button>
+    </div>
+
+    <div class="list" id="task-list"></div>
+
+    <div class="empty hidden" id="empty-state">
+      <span>✓</span>
+      Nothing here yet.
+    </div>
+
+    <div class="footer hidden" id="footer">
+      <span class="count" id="count"></span>
+      <button class="clear-btn" id="clear-btn">Clear done</button>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
